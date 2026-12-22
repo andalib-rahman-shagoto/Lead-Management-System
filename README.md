@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI-Powered Lead Management System
 
-## Getting Started
+## 1. Project Overview
 
-First, run the development server:
+## 2. Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 3. Technology Stack
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 4. Architecture
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 5. Database Design
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 6. Third-Party Integration
+   - Resend API
+   - Authentication
+   - Error handling
 
-## Learn More
+## 7. AI Integration
+   - Gemini model
+   - Prompt engineering
+   - Structured output
+   - Lead classification
 
-To learn more about Next.js, take a look at the following resources:
+## 8. Installation
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 9. Environment Variables
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 10. Database Setup
 
-## Deploy on Vercel
+## 11. Running the Application
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 12. API Documentation
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 13. Testing
+
+## 14. Known Limitations
+
+## 15. AI Development Tools Used
