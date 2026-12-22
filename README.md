@@ -1,5 +1,23 @@
 # AI-Powered Lead Management System
 
+## Table of Contents
+
+1. [Project Overview](#1-project-overview)
+2. [Features](#2-features)
+3. [Technology Stack](#3-technology-stack)
+4. [Architecture](#4-architecture)
+5. [Database Design](#5-database-design)
+6. [Third-Party Integration](#6-third-party-integration)
+7. [AI Integration](#7-ai-integration)
+8. [Installation](#8-installation)
+9. [Environment Variables](#9-environment-variables)
+10. [Database Setup](#10-database-setup)
+11. [Running the Application](#11-running-the-application)
+12. [API Documentation](#12-api-documentation)
+13. [Testing](#13-testing)
+14. [Known Limitations](#14-known-limitations)
+15. [AI Development Tools Used](#15-ai-development-tools-used)
+
 ## 1. Project Overview
 
 The **AI-Powered Lead Management System** is a web application designed to help businesses manage potential customers (leads), track their status, and gain useful insights through Artificial Intelligence.
