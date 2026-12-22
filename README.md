@@ -104,42 +104,6 @@ The application follows a full-stack architecture.
    API Logs
 ```
 
-### Main Project Structure
-
-```text
-project/
-├── database/
-│   └── schema.sql
-│
-├── src/
-│   ├── app/
-│   │   ├── api/
-│   │   │   ├── health/
-│   │   │   ├── leads/
-│   │   │   └── ai/
-│   │   ├── globals.css
-│   │   ├── layout.tsx
-│   │   └── page.tsx
-│   │
-│   ├── components/
-│   │   ├── dashboard/
-│   │   └── ui/
-│   │
-│   └── lib/
-│       ├── db.ts
-│       ├── env.ts
-│       ├── gemini.ts
-│       ├── resend.ts
-│       └── validations/
-│           └── lead.ts
-│
-├── .env
-├── .env.example
-├── .gitignore
-├── package.json
-└── README.md
-```
-
 ## 5. Database Design
 
 The application uses MySQL with three main tables.
@@ -213,8 +177,6 @@ Resend is integrated to provide email notifications.
 - API keys are not hardcoded into application source files.
 - The application uses server-side environment variables for external API access.
 
-**Note:** User authentication and role-based access control have not yet been implemented.
-
 ### Error Handling
 
 - External API errors are caught and handled.
@@ -276,8 +238,8 @@ Make sure the following are installed:
 ### Clone the Repository
 
 ```bash
-git clone <your-repository-url>
-cd <project-folder>
+git clone https://github.com/andalib-rahman-shagoto/Lead-Management-System.git
+cd Lead-Management-System
 ```
 
 ### Install Dependencies
@@ -294,28 +256,23 @@ Add the following variables:
 
 ```env
 # Database
-DB_HOST=localhost
-DB_PORT=3306
-DB_USER=your_mysql_username
-DB_PASSWORD=your_mysql_password
-DB_NAME=lead_management
+DB_HOST=Your_DB_Host_Here
+DB_PORT=Your_DB_Port_Here
+DB_USER=Your_DB_User_Here
+DB_PASSWORD=Your_DB_Password_Here
+DB_NAME=Your_DB_Name_Here
 
-# Google Gemini
-GEMINI_API_KEY=your_gemini_api_key
-GEMINI_MODEL=your_gemini_model
+# Gemini
+GEMINI_API_KEY=Your_Gemini_API_Key_Here
+GEMINI_MODEL=Your_Gemini_Model_Here
 
 # Resend
-RESEND_API_KEY=your_resend_api_key
-RESEND_FROM_EMAIL=your_verified_sender_email
-NOTIFICATION_EMAIL=your_notification_email
+RESEND_API_KEY=Your_RESEND_API_Key_Here
+RESEND_FROM_EMAIL=Your_RESEND_FROM_EMAIL_Here
+NOTIFICATION_EMAIL=Your_NOTIFICATION_EMAIL_Here
 ```
 
 Replace the placeholder values with your actual credentials.
-
-**Important:**
-- Never commit `.env` to Git.
-- Use `.env.example` to document required environment variables without exposing credentials.
-- Keep API keys on the server side.
 
 ## 10. Database Setup
 

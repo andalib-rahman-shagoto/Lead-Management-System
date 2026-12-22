@@ -71,7 +71,7 @@ export default function RecentLeads({
                     <button
                       type="button"
                       onClick={() => onSelectLead(lead)}
-                      className="text-left"
+                      className="text-left cursor-pointer"
                     >
                       <p className="font-medium text-indigo-700 hover:underline">
                         {lead.name}
